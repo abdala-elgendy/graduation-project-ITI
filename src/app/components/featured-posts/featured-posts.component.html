@@ -1,0 +1,12 @@
+<section class="featured-posts">
+  <div class="container">
+    <h2 class="section-title">Latest Posts</h2>
+    <div class="posts-grid">
+      <app-article-card 
+        *ngFor="let post of featuredPosts" 
+        [article]="post"
+        size="small">
+      </app-article-card>
+    </div>
+  </div>
+</section>

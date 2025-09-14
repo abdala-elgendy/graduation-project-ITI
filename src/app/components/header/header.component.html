@@ -1,0 +1,21 @@
+<header class="header">
+  <div class="container">
+    <div class="header__content">
+      <div class="header__logo">
+        <h1>Blog</h1>
+      </div>
+      <nav class="header__nav" [class.header__nav--open]="isMenuOpen">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="nav__link" (click)="navigateToHome()">Home</a></li>
+          <li class="nav__item"><a href="#" class="nav__link" (click)="navigateToLatest()">Latest</a></li>
+          <li class="nav__item"><a href="#" class="nav__link" (click)="navigateToAbout()">About</a></li>
+        </ul>
+      </nav>
+      <button class="header__menu-toggle" (click)="toggleMenu()" [class.header__menu-toggle--open]="isMenuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>

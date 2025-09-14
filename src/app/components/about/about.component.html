@@ -1,0 +1,112 @@
+<div class="about-page">
+  <!-- About Header Section -->
+  <section class="about-header">
+    <div class="container">
+      <div class="about-header__content">
+        <span class="about-label">ABOUT</span>
+        <h1 class="about-title">CLITA INCORRUPTE AT VIX. NAM TE MOLESTIE IUDICABIT ERRORIBUS ODIO.</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Image Section -->
+  <section class="hero-image">
+    <div class="container">
+      <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200&h=400&fit=crop" 
+           alt="Flamingos in nature" 
+           class="hero-image__img">
+    </div>
+  </section>
+
+  <!-- This is Noiceland Section -->
+  <section class="company-info">
+    <div class="container">
+      <div class="company-info__content">
+        <h2 class="company-info__title">THIS IS NOICELAND.</h2>
+        <div class="company-info__text">
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+        <a href="#contact" class="contact-link">CONTACT US</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Team Section -->
+  <section class="team-section">
+    <div class="container">
+      <h2 class="team-section__title">OUR TEAM.</h2>
+      <div class="team-grid">
+        <div class="team-member" *ngFor="let member of teamMembers">
+          <div class="team-member__image">
+            <img [src]="member.image" [alt]="member.name">
+          </div>
+          <div class="team-member__info">
+            <h3 class="team-member__name">{{ member.name }}</h3>
+            <p class="team-member__position">{{ member.position }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <h2 class="contact-section__title">WANNA GET IN TOUCH?</h2>
+      <p class="contact-section__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      
+      <div class="contact-boxes">
+        <div class="contact-box">
+          <div class="contact-box__number">1</div>
+          <div class="contact-box__content">
+            <h3 class="contact-box__title">ADDRESS</h3>
+            <p class="contact-box__text">144 N 7th St. #536</p>
+            <p class="contact-box__text">Brooklyn, NY 11249</p>
+            <p class="contact-box__text">United States</p>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <div class="contact-box__number">2</div>
+          <div class="contact-box__content">
+            <h3 class="contact-box__title">GENERAL INQUIRIES</h3>
+            <p class="contact-box__text">hello&#64;noiceland.co</p>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <div class="contact-box__number">3</div>
+          <div class="contact-box__content">
+            <h3 class="contact-box__title">PRESS INQUIRIES</h3>
+            <p class="contact-box__text">press&#64;noiceland.co</p>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <div class="contact-box__number">4</div>
+          <div class="contact-box__content">
+            <h3 class="contact-box__title">POTENTIAL CONTRIBUTORS</h3>
+            <p class="contact-box__text">collab&#64;noiceland.co</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="about-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h2>NOICELAND</h2>
+        </div>
+        <nav class="footer-nav">
+          <a href="#" class="footer-link" (click)="navigateToHome()">Home</a>
+          <a href="#" class="footer-link" (click)="navigateToLatest()">Latest</a>
+          <a href="#" class="footer-link">About</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</div>

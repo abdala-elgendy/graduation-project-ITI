@@ -1,0 +1,15 @@
+<section class="featured-article" *ngIf="featuredArticle">
+  <div class="container">
+    <div class="featured-content">
+      <div class="featured-image">
+        <img [src]="featuredArticle.imageUrl" [alt]="featuredArticle.title" />
+      </div>
+      <div class="featured-text">
+        <span class="category">{{ featuredArticle.category }}</span>
+        <h1 class="title">{{ featuredArticle.title }}</h1>
+        <p class="excerpt">{{ featuredArticle.excerpt }}</p>
+        <p class="author">{{ featuredArticle.author }}</p>
+      </div>
+    </div>
+  </div>
+</section>
