@@ -1,0 +1,12 @@
+<section class="latest-posts">
+  <div class="container">
+    <h2 class="section-title">Latest Posts</h2>
+    <div class="posts-grid">
+      <app-article-card 
+        *ngFor="let post of latestPosts" 
+        [article]="post"
+        size="medium">
+      </app-article-card>
+    </div>
+  </div>
+</section>
